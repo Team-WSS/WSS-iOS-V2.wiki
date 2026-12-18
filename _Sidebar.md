@@ -2,24 +2,61 @@
 **[🏠 Home](Home)**
 
 <details open>
-<summary><b>🧩 Claude 스킬 (15)</b></summary>
+<summary><b>🧩 Claude 스킬 (16)</b></summary>
 
 - **[전체 목록](Claude-Skills)**
-- [api-spec](Skill-api-spec)
-- [archive-debug](Skill-archive-debug)
-- [archive-release](Skill-archive-release)
+
+<details open>
+<summary>🔁 작업 흐름 (5)</summary>
+
+- [make-PR](Skill-make-PR)
+- [new-feature](Skill-new-feature)
+- [new-issue](Skill-new-issue)
+- [ready-merge](Skill-ready-merge)
+- [rebase](Skill-rebase)
+
+</details>
+
+<details open>
+<summary>📰 커밋 (3)</summary>
+
 - [commit-all](Skill-commit-all)
 - [commit-staged](Skill-commit-staged)
 - [commit](Skill-commit)
-- [learn](Skill-learn)
-- [make-PR](Skill-make-PR)
+
+</details>
+
+<details open>
+<summary>🚀 배포 (3)</summary>
+
+- [archive-debug](Skill-archive-debug)
+- [archive-release](Skill-archive-release)
 - [make-release-PR](Skill-make-release-PR)
-- [new-feature](Skill-new-feature)
-- [new-issue](Skill-new-issue)
+
+</details>
+
+<details open>
+<summary>🛠️ 개발 보조 (2)</summary>
+
+- [api-spec](Skill-api-spec)
 - [new-module](Skill-new-module)
-- [ready-merge](Skill-ready-merge)
-- [rebase](Skill-rebase)
+
+</details>
+
+<details open>
+<summary>🧪 테스트 (1)</summary>
+
+- [rewrite-domain-tests](Skill-rewrite-domain-tests)
+
+</details>
+
+<details open>
+<summary>⚙️ 환경·문서 (2)</summary>
+
+- [learn](Skill-learn)
 - [setup](Skill-setup)
+
+</details>
 
 </details>
 
