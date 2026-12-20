@@ -10,7 +10,7 @@
 WSS-iOS-V2에서 서버 API 스펙(OpenAPI/Swagger)이 필요할 때 사용한다. Data 레이어 DTO·Endpoint를 짜기 전, Domain Entity 필드셋을 확정하기 전, 또는 응답 필드·에러 코드를 확인할 때 dev 서버 OpenAPI 명세를 받아 읽는다. "API 스펙 확인해줘", "스웨거 봐줘", "이 엔드포인트 응답이 뭐야", "/api-spec <키워드>" 같은 요청에 트리거.
 
 - 원본: [.claude/skills/api-spec/SKILL.md](https://github.com/Team-WSS/WSS-iOS-V2/blob/develop/.claude/skills/api-spec/SKILL.md)
-- 추가 이유·변경 이력: [아카이브 이슈](https://github.com/Team-WSS/WSS-iOS-V2/issues?q=label%3Askill-archive+%22%5BSkill%5D+api-spec%22+in%3Atitle) (Discord 스레드 링크도 거기 있어요)
+- 추가 이유·변경 이력·논의: [Discord 포럼 글](https://discord.com/channels/1185753783020568648/1583390725398208533)
 - 호출: Claude Code에서 `/api-spec` 또는 설명의 트리거 문구로 요청
 
 ---

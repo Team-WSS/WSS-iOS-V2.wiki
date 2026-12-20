@@ -10,7 +10,7 @@
 WSS-iOS-V2 프로젝트에서, 작업 중 발견한 함정·교훈·주의사항을 가장 가까운 CLAUDE.md의 "주의사항" 절에 누적해 문서를 살아있게 유지할 때 사용한다. "방금 배운 거 기록해줘", "이건 함정이었어", "이 주의사항 문서에 남겨줘", 또는 "/learn" 같은 요청에 트리거. 코드만 봐선 모르는 것(숨은 의존·함정·예외·왜)만 기록한다.
 
 - 원본: [.claude/skills/learn/SKILL.md](https://github.com/Team-WSS/WSS-iOS-V2/blob/develop/.claude/skills/learn/SKILL.md)
-- 추가 이유·변경 이력: [아카이브 이슈](https://github.com/Team-WSS/WSS-iOS-V2/issues?q=label%3Askill-archive+%22%5BSkill%5D+learn%22+in%3Atitle) (Discord 스레드 링크도 거기 있어요)
+- 추가 이유·변경 이력·논의: [Discord 포럼 글](https://discord.com/channels/1185753783020568648/1583390817794396234)
 - 호출: Claude Code에서 `/learn` 또는 설명의 트리거 문구로 요청
 
 ---

@@ -10,7 +10,7 @@
 WSS-iOS-V2에서 아직 "테스트=기능 명세" 기준으로 안 바뀐 Domain 모듈의 테스트를 다시 쓸 때 사용한다(#293에서 Auth·NovelReview·Base·Collection에 한 과정 그대로). 모듈명을 받아 ① 현재 소스와 기존 테스트 읽기(기존 테스트는 실제 사고 기록만 추림) → ② 기준 모듈(NovelReviewDomain)을 본떠 테스트 목록 초안 → ③ 사람이 목록 승인 → ④ 테스트 재작성·넘기기 테스트 정리 → ⑤ ArchLint 적용 범위에 추가·검사 통과·TEST_SPEC.md 생성 → ⑥ 사람이 본문 훑기 → ⑦ 뮤테이션 도구 실행·살아남은 버그를 사람이 판단, 까지 단계별 게이트로 진행한다. "도메인 테스트 다시 쓰자", "이 모듈 테스트 명세로 바꾸자", 또는 "/rewrite-domain-tests <ModuleName>" 같은 요청에 트리거. 새 코드를 TDD로 쓰는 일이나 Feature/Data 테스트는 범위 밖.
 
 - 원본: [.claude/skills/rewrite-domain-tests/SKILL.md](https://github.com/Team-WSS/WSS-iOS-V2/blob/develop/.claude/skills/rewrite-domain-tests/SKILL.md)
-- 추가 이유·변경 이력: [아카이브 이슈](https://github.com/Team-WSS/WSS-iOS-V2/issues?q=label%3Askill-archive+%22%5BSkill%5D+rewrite-domain-tests%22+in%3Atitle) (Discord 스레드 링크도 거기 있어요)
+- 추가 이유·변경 이력·논의: [Discord 포럼 글](https://discord.com/channels/1185753783020568648/1583390941480226948)
 - 호출: Claude Code에서 `/rewrite-domain-tests` 또는 설명의 트리거 문구로 요청
 
 ---

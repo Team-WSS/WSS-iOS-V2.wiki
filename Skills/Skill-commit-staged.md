@@ -10,7 +10,7 @@
 WSS-iOS-V2 프로젝트에서, 이미 스테이징된(staged) Git 변경분만 커밋할 때 사용한다. unstaged·untracked 작업은 그대로 보존하고, 스테이징된 것만 검사해 커밋한다. "스테이징한 거 커밋", "/commit-staged" 같은 요청에 트리거. 커밋 양식은 `[Type] #이슈 - 내용`으로 고정.
 
 - 원본: [.claude/skills/commit-staged/SKILL.md](https://github.com/Team-WSS/WSS-iOS-V2/blob/develop/.claude/skills/commit-staged/SKILL.md)
-- 추가 이유·변경 이력: [아카이브 이슈](https://github.com/Team-WSS/WSS-iOS-V2/issues?q=label%3Askill-archive+%22%5BSkill%5D+commit-staged%22+in%3Atitle) (Discord 스레드 링크도 거기 있어요)
+- 추가 이유·변경 이력·논의: [Discord 포럼 글](https://discord.com/channels/1185753783020568648/1583390787071254593)
 - 호출: Claude Code에서 `/commit-staged` 또는 설명의 트리거 문구로 요청
 
 ---

@@ -10,7 +10,7 @@
 WSS-iOS-V2 프로젝트에서, 현재 Git 변경 전부를 스테이징해 커밋할 때 사용한다. 개수를 지정하지 않아도 무관한 개념이 섞여 있으면 자동으로 나눠 커밋하며, 사용자가 개수를 지정하면 그 개수를 강제한다. "전부 커밋", "다 커밋해줘", "/commit-all", "/commit-all 3" 같은 요청에 트리거. 커밋 양식은 `[Type] #이슈 - 내용`으로 고정.
 
 - 원본: [.claude/skills/commit-all/SKILL.md](https://github.com/Team-WSS/WSS-iOS-V2/blob/develop/.claude/skills/commit-all/SKILL.md)
-- 추가 이유·변경 이력: [아카이브 이슈](https://github.com/Team-WSS/WSS-iOS-V2/issues?q=label%3Askill-archive+%22%5BSkill%5D+commit-all%22+in%3Atitle) (Discord 스레드 링크도 거기 있어요)
+- 추가 이유·변경 이력·논의: [Discord 포럼 글](https://discord.com/channels/1185753783020568648/1583390772508491860)
 - 호출: Claude Code에서 `/commit-all` 또는 설명의 트리거 문구로 요청
 
 ---
