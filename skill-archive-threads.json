@@ -1,0 +1,69 @@
+{
+  "guild": "1185753783020568648",
+  "skills": {
+    "api-spec": {
+      "deleted": false,
+      "thread": "1583390725398208533"
+    },
+    "archive-debug": {
+      "deleted": false,
+      "thread": "1583390740795367475"
+    },
+    "archive-release": {
+      "deleted": false,
+      "thread": "1583390756800954419"
+    },
+    "commit": {
+      "deleted": false,
+      "thread": "1583390802040725634"
+    },
+    "commit-all": {
+      "deleted": false,
+      "thread": "1583390772508491860"
+    },
+    "commit-staged": {
+      "deleted": false,
+      "thread": "1583390787071254593"
+    },
+    "learn": {
+      "deleted": false,
+      "thread": "1583390817794396234"
+    },
+    "make-PR": {
+      "deleted": false,
+      "thread": "1583390834668077129"
+    },
+    "make-release-PR": {
+      "deleted": false,
+      "thread": "1583390850250182687"
+    },
+    "new-feature": {
+      "deleted": false,
+      "thread": "1583390865056075911"
+    },
+    "new-issue": {
+      "deleted": false,
+      "thread": "1583390879215788209"
+    },
+    "new-module": {
+      "deleted": false,
+      "thread": "1583390895548669965"
+    },
+    "ready-merge": {
+      "deleted": false,
+      "thread": "1583390911637758033"
+    },
+    "rebase": {
+      "deleted": false,
+      "thread": "1583390927316197458"
+    },
+    "rewrite-domain-tests": {
+      "deleted": false,
+      "thread": "1583390941480226948"
+    },
+    "setup": {
+      "deleted": false,
+      "thread": "1583390955627610177"
+    }
+  }
+}
